@@ -1,13 +1,66 @@
-# Rent-Calculator
+# 🏠 Rent Calculator
 
-rent = int(input("enter your hostel/flat rent = "))
-Food = int(input("enter the amount of food ordered = "))
-electricity_spend = int(input("enter the total of electricity spend = "))
-charge_par_unit = int(input("enter the charge par unit = "))
-person = int(input("enter the number of person living in room/flat = "))
+> **A simple Python utility for calculating the per-person share of rent, food, and electricity costs.**
 
-total_bill = electricity_spend * charge_par_unit
+[![Python](https://img.shields.io/badge/Python-3.x-blue?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
 
-output = (rent + Food + total_bill) // person
+## 🚀 Overview
 
-print("each person will pay = ", output)
+This command-line application calculates a shared household or hostel expense by combining rent, food, and electricity costs, then dividing the total among the number of people.
+
+## ✨ Features
+
+- 🏠 Enter rent expenses
+- 🍽️ Enter food expenses
+- ⚡ Calculate electricity cost from units and per-unit price
+- 👥 Split the total between multiple people
+- 🖥️ Display the amount each person should pay
+
+## 🧮 Calculation
+
+```text
+Electricity Total = Electricity Units × Charge Per Unit
+
+Per Person = (Rent + Food + Electricity Total) ÷ Number of People
+```
+
+## 🧰 Technologies
+
+- Python
+- Variables
+- User input
+- Arithmetic operators
+- Integer conversion
+
+## ▶️ Run the Project
+
+```bash
+python main.py
+```
+
+## 🧠 What I Practiced
+
+- Collecting and converting user input
+- Arithmetic calculations
+- Variables and expressions
+- Building a practical CLI utility
+- Translating a real-world problem into Python logic
+
+## 🔧 Possible Improvements
+
+- Support decimal amounts
+- Add input validation
+- Add a graphical interface
+- Save calculation history
+- Generate a shareable expense report
+
+## 👨‍💻 About Me
+
+I'm **Amjid Khan**, a Python developer focused on **web scraping, Selenium automation, and practical Python development**.
+
+- 💼 [LinkedIn](https://linkedin.com/in/amjid-khan-69231a397/)
+- 📧 `contact.amjid.freelancer@gmail.com`
+
+---
+
+⭐ **If you find this project useful, consider giving it a star!**
