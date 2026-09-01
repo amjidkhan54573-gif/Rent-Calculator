@@ -1,62 +1,59 @@
-# 🏠 Rent Calculator
+# 🏠 Shared Rent Calculator
 
-> **A simple Python utility for calculating the per-person share of rent, food, and electricity costs.**
+![Project Cover](assets/project-cover.svg)
+
+> **A Python utility for calculating and splitting shared household expenses.**
 
 [![Python](https://img.shields.io/badge/Python-3.x-blue?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
 
 ## 🚀 Overview
 
-This command-line application calculates a shared household or hostel expense by combining rent, food, and electricity costs, then dividing the total among the number of people.
+Calculates combined rent, food, and electricity expenses and divides the total among multiple people.
 
 ## ✨ Features
 
-- 🏠 Enter rent expenses
-- 🍽️ Enter food expenses
-- ⚡ Calculate electricity cost from units and per-unit price
-- 👥 Split the total between multiple people
-- 🖥️ Display the amount each person should pay
+- 🏠 Rent calculation
+- 🍽️ Food expenses
+- ⚡ Electricity cost from units and rate
+- 👥 Per-person expense splitting
+- 🖥️ Interactive CLI
 
-## 🧮 Calculation
+## 🧮 Formula
 
 ```text
-Electricity Total = Electricity Units × Charge Per Unit
-
-Per Person = (Rent + Food + Electricity Total) ÷ Number of People
+Electricity = Units × Rate
+Per Person = (Rent + Food + Electricity) ÷ People
 ```
 
-## 🧰 Technologies
-
-- Python
-- Variables
-- User input
-- Arithmetic operators
-- Integer conversion
-
-## ▶️ Run the Project
+## ▶️ Run
 
 ```bash
 python main.py
 ```
 
-## 🧠 What I Practiced
+## 🧰 Tech Stack
 
-- Collecting and converting user input
-- Arithmetic calculations
+**Python · User Input · Arithmetic · Variables · CLI**
+
+## 🧠 Skills Demonstrated
+
+- Input conversion
+- Arithmetic logic
 - Variables and expressions
-- Building a practical CLI utility
-- Translating a real-world problem into Python logic
+- Real-world problem solving
+- CLI utility design
 
-## 🔧 Possible Improvements
+## 🔧 Future Improvements
 
-- Support decimal amounts
-- Add input validation
-- Add a graphical interface
-- Save calculation history
-- Generate a shareable expense report
+- Decimal amounts
+- Input validation
+- GUI interface
+- Calculation history
+- Expense report export
 
-## 👨‍💻 About Me
+## 👨‍💻 About
 
-I'm **Amjid Khan**, a Python developer focused on **web scraping, Selenium automation, and practical Python development**.
+**Amjid Khan** — Python developer focused on **web scraping, Selenium automation, and practical Python development**.
 
 - 💼 [LinkedIn](https://linkedin.com/in/amjid-khan-69231a397/)
 - 📧 `contact.amjid.freelancer@gmail.com`
